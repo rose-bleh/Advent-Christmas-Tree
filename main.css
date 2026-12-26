@@ -32,7 +32,7 @@ h1 {
 }
 .gift {
     position: absolute;
-    width: 10%;
+    width: 30%;
     transform: translate(-50%, -50%);
 }
  
@@ -42,6 +42,28 @@ h1 {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+#picker img {
+    width: 96px;
+    height: 56px;
+    padding:4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+#picker input:checked + img {
+    border-color: rgb(15, 18, 54);
+    background: #e5ecf3;
 }
 * {
     box-sizing: border-box;
